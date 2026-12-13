@@ -117,6 +117,9 @@ Live pin cards — descriptions, languages, and stars update as the repos do. Th
 
 | Project | What it is |
 |---|---|
+| **[tymie](https://github.com/dfunani/tymie)** | Work in progress |
+| **[rustner](https://github.com/dfunani/rustner)** | Work in progress |
+| **[short-purl](https://github.com/dfunani/short-purl)** | Work in progress |
 | **[rooted](https://github.com/dfunani/rooted)** · [site](https://rooted-roan.vercel.app) | Work in progress |
 | **[Advent_of_code](https://github.com/dfunani/Advent_of_code)** | Advent of code |
 | **[afro_llm](https://github.com/dfunani/afro_llm)** | LLM experiments |
@@ -149,4 +152,4 @@ These cards read GitHub live when the profile is opened, so commit counts, langu
 
 Chelsea fan. Always learning a language. [Say hello →](mailto:dfunani@live.co.za)
 
-<sub>Featured + catalog last refreshed 2026-12-06 04:32 UTC · 42 public repos</sub>
+<sub>Featured + catalog last refreshed 2026-12-13 10:30 UTC · 45 public repos</sub>
